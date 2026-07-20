@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jahidul Islam Shajib | Portfolio</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f5f5f5;
+color:#333;
+}
+
+/*================ NAVBAR =================*/
+
+header{
+background:#0d47a1;
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+font-size:26px;
+font-weight:bold;
+color:#fff;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:#fff;
+font-weight:600;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#ffd54f;
+}
+
+.hire-btn{
+padding:10px 22px;
+background:#ff9800;
+color:#fff;
+border-radius:5px;
+text-decoration:none;
+font-weight:bold;
+transition:.3s;
+}
+
+.hire-btn:hover{
+background:#fb8c00;
+}
+
+/*================ HERO =================*/
+
+.hero{
+background:#1565c0;
+color:#fff;
+padding:80px 8%;
+display:flex;
+align-items:center;
+justify-content:space-between;
+flex-wrap:wrap;
+}
+
+.hero-text{
+flex:1;
+min-width:300px;
+}
+
+.hero-text h1{
+font-size:42px;
+margin-bottom:15px;
+}
+
+.hero-text p{
+line-height:1.8;
+font-size:17px;
+margin-bottom:20px;
+}
+
+.hero-image{
+flex:1;
+text-align:center;
+min-width:300px;
+}
+
+.hero-image img{
+width:330px;
+height:330px;
+object-fit:cover;
+border-radius:50%;
+border:8px solid white;
+box-shadow:0 10px 25px rgba(0,0,0,.3);
+}
+
+.social{
+margin-top:20px;
+}
+
+.social a{
+display:inline-flex;
+align-items:center;
+justify-content:center;
+width:45px;
+height:45px;
+background:#fff;
+color:#1565c0;
+margin-right:10px;
+border-radius:50%;
+font-size:20px;
+transition:.3s;
+text-decoration:none;
+}
+
+.social a:hover{
+background:#ff9800;
+color:white;
+transform:translateY(-5px);
+}
+
+.socialc{
+margin-top:20px;
+}
+
+.socialc a i{
+display:inline-flex;
+align-items:center;
+justify-content:center;
+width:45px;
+height:45px;
+background:#1565c0;
+color:#fff;
+margin-right:10px;
+border-radius:50%;
+font-size:20px;
+transition:.3s;
+text-decoration:none;
+}
+
+.socialc a i:hover{
+background:#ff9800;
+color:white;
+transform:translateY(-5px);
+}
+
+/*================ SERVICE =================*/
+
+.services{
+padding:80px 8%;
+background:#E3F2FD;
+}
+
+.title{
+text-align:center;
+font-size:35px;
+margin-bottom:50px;
+color:#0D47A1;
+}
+
+.service-box{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+.card{
+background:#fff;
+padding:35px;
+text-align:center;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card i{
+font-size:45px;
+color:#1565c0;
+margin-bottom:20px;
+}
+
+.card h3{
+margin-bottom:15px;
+}
+
+/*================ CONTACT =================*/
+
+.contact{
+padding:80px 8%;
+background:#FFF3E0;
+}
+
+.contact-wrapper{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+}
+
+.contact-info{
+background:white;
+padding:40px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.contact-info h2{
+margin-bottom:25px;
+color:#0D47A1;
+}
+
+.contact-info p{
+margin-bottom:20px;
+font-size:17px;
+}
+
+.contact-info i{
+color:#1565c0;
+margin-right:10px;
+}
+
+.contact-form{
+background:white;
+padding:40px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.contact-form input,
+.contact-form textarea{
+width:100%;
+padding:15px;
+margin-bottom:20px;
+border:1px solid #ddd;
+border-radius:5px;
+font-size:16px;
+}
+
+.contact-form textarea{
+height:160px;
+resize:none;
+}
+
+.contact-form button{
+background:#1565c0;
+color:white;
+padding:15px 35px;
+border:none;
+font-size:17px;
+border-radius:5px;
+cursor:pointer;
+}
+
+.contact-form button:hover{
+background:#0D47A1;
+}
+
+.footer{
+background:#0D47A1;
+color:white;
+padding:25px;
+text-align:center;
+}
+
+@media(max-width:992px){
+
+.service-box{
+grid-template-columns:repeat(2,1fr);
+}
+
+.contact-wrapper{
+grid-template-columns:1fr;
+}
+
+.hero{
+flex-direction:column-reverse;
+text-align:center;
+}
+
+}
+
+@media(max-width:768px){
+
+.service-box{
+grid-template-columns:1fr;
+}
+
+nav ul{
+display:none;
+}
+
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="logo">SHAJIB</div>
+
+<nav>
+
+<ul>
+
+<li><a href="#">Home</a></li>
+
+<li><a href="#">About Us</a></li>
+
+<li><a href="#">Service</a></li>
+
+<li><a href="#">Contact Us</a></li>
+
+</ul>
+
+</nav>
+
+<a href="#" class="hire-btn">Hire Me</a>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Hi, I'm <br>Jahidul Islam Shajib</h1>
+
+<p>
+A passionate and results-driven Professional Freelancer from Bangladesh.
+I specialize in WordPress Development, Web Design, SEO,
+Digital Marketing, IT Support, and Graphic Design.
+I enjoy building responsive websites,
+optimizing online presence,
+and creating digital solutions that help businesses grow.
+</p>
+
+<div class="social">
+
+<a href="#"><i class="fab fa-facebook-f"></i></a>
+
+<a href="#"><i class="fab fa-instagram"></i></a>
+
+<a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+<a href="#"><i class="fab fa-twitter"></i></a>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+
+<img src="Jahidul.png" alt="Jahidul Islam Shajib">
+
+</div>
+
+</section>
+
+<section class="services">
+
+<h2 class="title">My Services</h2>
+
+<div class="service-box">
+
+<div class="card">
+<i class="fab fa-wordpress"></i>
+<h3>WordPress Development</h3>
+<p>Professional Responsive WordPress Website Development.</p>
+</div>
+
+<div class="card">
+<i class="fab fa-html5"></i>
+<h3>HTML, CSS & JavaScript</h3>
+<p>Modern Responsive Front-end Web Development.</p>
+</div>
+
+<div class="card">
+<i class="fas fa-search"></i>
+<h3>SEO</h3>
+<p>Search Engine Optimization to improve website ranking.</p>
+</div>
+
+<div class="card">
+<i class="fas fa-bullhorn"></i>
+<h3>Digital Marketing</h3>
+<p>Facebook Marketing, Google Ads & Social Media Promotion.</p>
+</div>
+
+<div class="card">
+<i class="fas fa-pen-nib"></i>
+<h3>Graphic Design</h3>
+<p>Professional Logo, Banner & Branding Design.</p>
+</div>
+
+<div class="card">
+<i class="fas fa-laptop-medical"></i>
+<h3>IT Support</h3>
+<p>Computer Troubleshooting & Technical Support.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="contact">
+
+<h2 class="title">Contact Me</h2>
+
+<div class="contact-wrapper">
+
+<div class="contact-info">
+
+<h2>Contact Information</h2>
+
+<p><i class="fas fa-phone"></i>01670655981</p>
+
+<p><i class="fas fa-envelope"></i>shajibprogrammer@gmail.com</p>
+
+<p><i class="fas fa-location-dot"></i>Atpara, Netrakona, Bangladesh</p>
+
+<p><i class="fas fa-globe"></i>www.infojishajib.info</p>
+
+<div class="socialc">
+
+<a href="#"><i class="fab fa-facebook-f"></i></a>
+
+<a href="#"><i class="fab fa-instagram"></i></a>
+
+<a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+<a href="#"><i class="fab fa-twitter"></i></a>
+
+</div>
+
+</div>
+
+<div class="contact-form">
+
+<form>
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<input type="text" placeholder="Subject">
+
+<textarea placeholder="Your Message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+<footer class="footer">
+
+<p>© 2026 Jahidul Islam Shajib | All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
